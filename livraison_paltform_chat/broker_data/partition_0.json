@@ -1,0 +1,234 @@
+[
+  {
+    "event_id": "EVT-1780585720-b7497908",
+    "order_id": "ORD-20260604-0003",
+    "event_type": "order_created",
+    "event_time": "2026-06-04T16:08:40.975415",
+    "partition_key": "Rabat",
+    "courier_id": "CRR-03",
+    "city": "Rabat",
+    "zone": "Agdal",
+    "amount": 120.0,
+    "items_count": 1,
+    "status": "created",
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 0,
+      "timestamp": "2026-06-04T16:08:40.975463"
+    }
+  },
+  {
+    "event_id": "EVT-1780585721-7a3fe9d1",
+    "order_id": "ORD-20260604-0003",
+    "event_type": "order_confirmed",
+    "event_time": "2026-06-04T16:08:41.315041",
+    "partition_key": "Rabat",
+    "courier_id": "CRR-03",
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 1,
+      "timestamp": "2026-06-04T16:08:41.315100"
+    }
+  },
+  {
+    "event_id": "EVT-1780585721-8ca137ed",
+    "order_id": "ORD-20260604-0003",
+    "event_type": "order_prepared",
+    "event_time": "2026-06-04T16:08:41.625021",
+    "partition_key": "Rabat",
+    "courier_id": "CRR-03",
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 2,
+      "timestamp": "2026-06-04T16:08:41.625048"
+    }
+  },
+  {
+    "event_id": "EVT-1780585721-f57b023e",
+    "order_id": "ORD-20260604-0003",
+    "event_type": "order_dispatched",
+    "event_time": "2026-06-04T16:08:41.932169",
+    "partition_key": "Rabat",
+    "courier_id": "CRR-03",
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 3,
+      "timestamp": "2026-06-04T16:08:41.932222"
+    }
+  },
+  {
+    "event_id": "EVT-1780585722-6607df1c",
+    "order_id": "ORD-20260604-0003",
+    "event_type": "order_delivered",
+    "event_time": "2026-06-04T16:08:42.240260",
+    "partition_key": "Rabat",
+    "courier_id": "CRR-03",
+    "amount": 120.0,
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 4,
+      "timestamp": "2026-06-04T16:08:42.240284"
+    }
+  },
+  {
+    "event_id": "EVT-1780585722-44f0f204",
+    "order_id": "ORD-20260604-0004",
+    "event_type": "order_created",
+    "event_time": "2026-06-04T16:08:42.453241",
+    "partition_key": "Marrakech",
+    "courier_id": "CRR-04",
+    "city": "Marrakech",
+    "zone": "Guéliz",
+    "amount": 550.0,
+    "items_count": 3,
+    "status": "created",
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 5,
+      "timestamp": "2026-06-04T16:08:42.453271"
+    }
+  },
+  {
+    "event_id": "EVT-1780585722-bec9a41c",
+    "order_id": "ORD-20260604-0004",
+    "event_type": "order_confirmed",
+    "event_time": "2026-06-04T16:08:42.758409",
+    "partition_key": "Marrakech",
+    "courier_id": "CRR-04",
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 6,
+      "timestamp": "2026-06-04T16:08:42.758433"
+    }
+  },
+  {
+    "event_id": "EVT-1780585723-c593c77d",
+    "order_id": "ORD-20260604-0004",
+    "event_type": "order_prepared",
+    "event_time": "2026-06-04T16:08:43.182402",
+    "partition_key": "Marrakech",
+    "courier_id": "CRR-04",
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 7,
+      "timestamp": "2026-06-04T16:08:43.182426"
+    }
+  },
+  {
+    "event_id": "EVT-1780585723-e496f3f8",
+    "order_id": "ORD-20260604-0004",
+    "event_type": "order_dispatched",
+    "event_time": "2026-06-04T16:08:43.598217",
+    "partition_key": "Marrakech",
+    "courier_id": "CRR-04",
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 8,
+      "timestamp": "2026-06-04T16:08:43.598240"
+    }
+  },
+  {
+    "event_id": "EVT-1780585724-f130d739",
+    "order_id": "ORD-20260604-0004",
+    "event_type": "delivery_failed",
+    "event_time": "2026-06-04T16:08:44.027410",
+    "partition_key": "Marrakech",
+    "failure_reason": "Adresse incorrecte",
+    "courier_id": "CRR-04",
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 9,
+      "timestamp": "2026-06-04T16:08:44.027433"
+    }
+  },
+  {
+    "event_id": "EVT-1780586309-ce5d580d",
+    "order_id": "ORD-20260604-0002",
+    "event_type": "order_created",
+    "event_time": "2026-06-04T16:18:29.221306",
+    "partition_key": "Casablanca",
+    "courier_id": "CRR-02",
+    "city": "Casablanca",
+    "zone": "Maarif",
+    "amount": 890.5,
+    "items_count": 5,
+    "status": "created",
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 10,
+      "timestamp": "2026-06-04T16:18:29.221368"
+    }
+  },
+  {
+    "event_id": "EVT-1780586310-954f10e1",
+    "order_id": "ORD-20260604-0005",
+    "event_type": "order_created",
+    "event_time": "2026-06-04T16:18:30.858198",
+    "partition_key": "Tanger",
+    "courier_id": "CRR-05",
+    "city": "Tanger",
+    "zone": "Centre",
+    "amount": 175.0,
+    "items_count": 1,
+    "status": "created",
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 11,
+      "timestamp": "2026-06-04T16:18:30.858229"
+    }
+  },
+  {
+    "event_id": "EVT-1780586780-2a07a4e8",
+    "order_id": "ORD-20260604-0001",
+    "event_type": "order_created",
+    "event_time": "2026-06-04T16:26:20.050154",
+    "partition_key": "Fes",
+    "courier_id": "CRR-01",
+    "city": "Fes",
+    "zone": "Saiss",
+    "amount": 245.0,
+    "items_count": 2,
+    "status": "created",
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 12,
+      "timestamp": "2026-06-04T16:26:20.050174"
+    }
+  },
+  {
+    "event_id": "EVT-1780586781-13b67a7b",
+    "order_id": "ORD-20260604-0003",
+    "event_type": "order_created",
+    "event_time": "2026-06-04T16:26:21.090370",
+    "partition_key": "Rabat",
+    "courier_id": "CRR-03",
+    "city": "Rabat",
+    "zone": "Agdal",
+    "amount": 120.0,
+    "items_count": 1,
+    "status": "created",
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 13,
+      "timestamp": "2026-06-04T16:26:21.090390"
+    }
+  },
+  {
+    "event_id": "EVT-1780591952-b205f755",
+    "order_id": "ORD-20260604-0002",
+    "event_type": "order_created",
+    "event_time": "2026-06-04T17:52:32.485729",
+    "partition_key": "Casablanca",
+    "courier_id": "CRR-02",
+    "city": "Casablanca",
+    "zone": "Maarif",
+    "amount": 890.5,
+    "items_count": 5,
+    "status": "created",
+    "_broker_metadata": {
+      "partition": 0,
+      "offset": 14,
+      "timestamp": "2026-06-04T17:52:32.485794"
+    }
+  }
+]

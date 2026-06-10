@@ -1,0 +1,20 @@
+[
+  {
+    "event_id": "EVT-1780586780-4ac66836",
+    "order_id": "ORD-20260604-0002",
+    "event_type": "order_created",
+    "event_time": "2026-06-04T16:26:20.563835",
+    "partition_key": "Casablanca",
+    "courier_id": "CRR-02",
+    "city": "Casablanca",
+    "zone": "Maarif",
+    "amount": 890.5,
+    "items_count": 5,
+    "status": "created",
+    "_broker_metadata": {
+      "partition": 2,
+      "offset": 0,
+      "timestamp": "2026-06-04T16:26:20.563897"
+    }
+  }
+]

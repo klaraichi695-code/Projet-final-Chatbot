@@ -1,0 +1,180 @@
+[
+  {
+    "event_id": "EVT-1780585718-7cccb44e",
+    "order_id": "ORD-20260604-0001",
+    "event_type": "order_created",
+    "event_time": "2026-06-04T16:08:38.045087",
+    "partition_key": "Fes",
+    "courier_id": "CRR-01",
+    "city": "Fes",
+    "zone": "Saiss",
+    "amount": 245.0,
+    "items_count": 2,
+    "status": "created",
+    "_broker_metadata": {
+      "partition": 1,
+      "offset": 0,
+      "timestamp": "2026-06-04T16:08:38.045127"
+    }
+  },
+  {
+    "event_id": "EVT-1780585718-3164e723",
+    "order_id": "ORD-20260604-0001",
+    "event_type": "order_confirmed",
+    "event_time": "2026-06-04T16:08:38.361143",
+    "partition_key": "Fes",
+    "courier_id": "CRR-01",
+    "_broker_metadata": {
+      "partition": 1,
+      "offset": 1,
+      "timestamp": "2026-06-04T16:08:38.361335"
+    }
+  },
+  {
+    "event_id": "EVT-1780585718-9a16a5f5",
+    "order_id": "ORD-20260604-0001",
+    "event_type": "order_prepared",
+    "event_time": "2026-06-04T16:08:38.674303",
+    "partition_key": "Fes",
+    "courier_id": "CRR-01",
+    "_broker_metadata": {
+      "partition": 1,
+      "offset": 2,
+      "timestamp": "2026-06-04T16:08:38.674363"
+    }
+  },
+  {
+    "event_id": "EVT-1780585719-671130a5",
+    "order_id": "ORD-20260604-0001",
+    "event_type": "order_dispatched",
+    "event_time": "2026-06-04T16:08:39.003969",
+    "partition_key": "Fes",
+    "courier_id": "CRR-01",
+    "_broker_metadata": {
+      "partition": 1,
+      "offset": 3,
+      "timestamp": "2026-06-04T16:08:39.004027"
+    }
+  },
+  {
+    "event_id": "EVT-1780585719-6cc06c02",
+    "order_id": "ORD-20260604-0001",
+    "event_type": "order_delivered",
+    "event_time": "2026-06-04T16:08:39.311317",
+    "partition_key": "Fes",
+    "courier_id": "CRR-01",
+    "amount": 245.0,
+    "_broker_metadata": {
+      "partition": 1,
+      "offset": 4,
+      "timestamp": "2026-06-04T16:08:39.311340"
+    }
+  },
+  {
+    "event_id": "EVT-1780585724-e41cb701",
+    "order_id": "ORD-20260604-0005",
+    "event_type": "order_created",
+    "event_time": "2026-06-04T16:08:44.503652",
+    "partition_key": "Tanger",
+    "courier_id": "CRR-05",
+    "city": "Tanger",
+    "zone": "Centre",
+    "amount": 175.0,
+    "items_count": 1,
+    "status": "created",
+    "_broker_metadata": {
+      "partition": 1,
+      "offset": 5,
+      "timestamp": "2026-06-04T16:08:44.503742"
+    }
+  },
+  {
+    "event_id": "EVT-1780585724-6477e8bf",
+    "order_id": "ORD-20260604-0005",
+    "event_type": "order_confirmed",
+    "event_time": "2026-06-04T16:08:44.874054",
+    "partition_key": "Tanger",
+    "courier_id": "CRR-05",
+    "_broker_metadata": {
+      "partition": 1,
+      "offset": 6,
+      "timestamp": "2026-06-04T16:08:44.874116"
+    }
+  },
+  {
+    "event_id": "EVT-1780585725-5089c337",
+    "order_id": "ORD-20260604-0005",
+    "event_type": "order_prepared",
+    "event_time": "2026-06-04T16:08:45.741153",
+    "partition_key": "Tanger",
+    "courier_id": "CRR-05",
+    "_broker_metadata": {
+      "partition": 1,
+      "offset": 7,
+      "timestamp": "2026-06-04T16:08:45.741185"
+    }
+  },
+  {
+    "event_id": "EVT-1780585726-e47d270f",
+    "order_id": "ORD-20260604-0005",
+    "event_type": "order_dispatched",
+    "event_time": "2026-06-04T16:08:46.171875",
+    "partition_key": "Tanger",
+    "courier_id": "CRR-05",
+    "_broker_metadata": {
+      "partition": 1,
+      "offset": 8,
+      "timestamp": "2026-06-04T16:08:46.171899"
+    }
+  },
+  {
+    "event_id": "EVT-1780585726-2a2e3504",
+    "order_id": "ORD-20260604-0005",
+    "event_type": "delivery_failed",
+    "event_time": "2026-06-04T16:08:46.513377",
+    "partition_key": "Tanger",
+    "failure_reason": "Adresse incorrecte",
+    "courier_id": "CRR-05",
+    "_broker_metadata": {
+      "partition": 1,
+      "offset": 9,
+      "timestamp": "2026-06-04T16:08:46.513440"
+    }
+  },
+  {
+    "event_id": "EVT-1780586308-01453147",
+    "order_id": "ORD-20260604-0001",
+    "event_type": "order_created",
+    "event_time": "2026-06-04T16:18:28.706612",
+    "partition_key": "Fes",
+    "courier_id": "CRR-01",
+    "city": "Fes",
+    "zone": "Saiss",
+    "amount": 245.0,
+    "items_count": 2,
+    "status": "created",
+    "_broker_metadata": {
+      "partition": 1,
+      "offset": 10,
+      "timestamp": "2026-06-04T16:18:28.706633"
+    }
+  },
+  {
+    "event_id": "EVT-1780591953-a3e6b34c",
+    "order_id": "ORD-20260604-0004",
+    "event_type": "order_created",
+    "event_time": "2026-06-04T17:52:33.536407",
+    "partition_key": "Marrakech",
+    "courier_id": "CRR-04",
+    "city": "Marrakech",
+    "zone": "Guéliz",
+    "amount": 550.0,
+    "items_count": 3,
+    "status": "created",
+    "_broker_metadata": {
+      "partition": 1,
+      "offset": 11,
+      "timestamp": "2026-06-04T17:52:33.536430"
+    }
+  }
+]

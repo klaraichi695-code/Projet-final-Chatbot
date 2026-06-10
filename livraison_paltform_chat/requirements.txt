@@ -1,0 +1,7 @@
+# Requirements for Delivery Platform with AI Assistant
+
+# AI Assistant
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# No additional packages needed - standard library used for rest
